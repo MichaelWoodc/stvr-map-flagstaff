@@ -1,0 +1,13 @@
+{
+  "source": "https://services1.arcgis.com/Rlvx5g8pKeK13apH/arcgis/rest/services/Coconino_County_Parcels_Open_Data/FeatureServer/0",
+  "bounds": [
+    -111.71910400035239,
+    35.122396999908304,
+    -111.50674499986162,
+    35.24327400034555
+  ],
+  "selection": "envelope intersects; includes land outside boundary",
+  "count": 25803,
+  "object_id_field": "OBJECTID",
+  "scottsdale_note": null
+}
